@@ -14,3 +14,22 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+
+conda activate ekam
+
+cd D:\ekam-dashboard\backend
+
+uvicorn main:app --reload --port 8000
+
+
+cd D:\ekam-dashboard
+
+npm run dev
+
+
+http://localhost:5173/
+
+
+http://localhost:5173/
